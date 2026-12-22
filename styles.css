@@ -706,3 +706,13 @@ html:has(.siteHead){scroll-padding-top:127px}
 .web .fIntro img{object-position:center 43%}
 .web .galleryArea .pictureRow figure img{object-position:center 45%}
 @media(max-width:740px){.web .eventPhotoFeature{grid-template-columns:1fr;gap:16px}.web .eventPhotoPair,.web .prayerPhotoPair{gap:8px}.web .hero[data-slide="0"] .heroImg{object-position:50% 40%}.web .hero[data-slide="2"] .heroImg{object-position:center 42%}}
+
+/* The first slide uses the original right-side graduation portrait, cropped for the banner. */
+@media(min-width:741px){
+ .web .hero[data-slide="0"] .heroImg{width:min(61%,930px);height:100%;object-fit:cover;object-position:center 7%;mask-image:linear-gradient(to right,transparent,#000 15%,#000 100%);-webkit-mask-image:linear-gradient(to right,transparent,#000 15%,#000 100%)}
+ .web .hero[data-slide="0"] .wash{background:linear-gradient(90deg,#003e2b 0%,#004a33 35%,#004a33c9 42%,#004a3340 53%,transparent 65%),linear-gradient(0deg,#00271a66,transparent 35%)}
+}
+@media(max-width:740px){
+ .web .hero[data-slide="0"] .heroImg{width:100%;object-fit:cover;object-position:center 6%}
+ .web .hero[data-slide="0"] .wash{background:linear-gradient(0deg,#00452f 0%,#00452ff5 16%,#00452f66 33%,transparent 60%)}
+}
