@@ -1,0 +1,4 @@
+Administrative boundaries and region markers adapted from Tanzania National Bureau of Statistics, 2019, via geoBoundaries gbOpen TZA ADM1, TZA-ADM1-24199039, CC BY 4.0. Simplified and projected for screen display. The computed interior points are region labels, not addresses or specific offices.
+https://www.geoboundaries.org/api/current/gbOpen/TZA/ADM1/
+https://creativecommons.org/licenses/by/4.0/
+Runfola, D., et al. (2020). geoBoundaries: A global database of political administrative boundaries. PLOS ONE, 15(4), e0231866. https://doi.org/10.1371/journal.pone.0231866
