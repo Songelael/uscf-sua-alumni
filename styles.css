@@ -633,3 +633,62 @@ dialog:is(.lightbox,.enquiry){margin:auto}
  .web .catalog{grid-template-columns:minmax(0,1fr)}
  .web .hero .intro .ctas .btn{padding-inline:9px;font-size:.84rem}
 }
+
+/* December 2026 fellowship homepage refresh */
+.web .siteHead{background:#fff;box-shadow:0 4px 22px #00331a1a}
+.web .siteHead .headFrame{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;width:100%;min-height:0}
+.web .siteHead .brand{margin-left:max(4vw,calc((100vw - 1510px)/2));height:76px;justify-self:start}
+.web .siteHead .navright{margin-right:max(4vw,calc((100vw - 1510px)/2))}
+.web .siteHead .brand img{border-radius:8px}
+.web .primaryNav{grid-column:1/-1;grid-row:2;justify-content:center;align-items:stretch;gap:clamp(18px,4vw,56px);padding:0 4vw;background:#003d2b;position:relative;min-height:49px}
+.web .primaryNav .navDirect,.web .primaryNav .navGroup>button{color:#fff;min-height:49px;letter-spacing:0;font-weight:750}
+.web .primaryNav :is(.navDirect[aria-current],button[data-current=true],button[aria-expanded=true],.navDirect:hover,.navGroup>button:hover){color:#d4f4a2}
+.web .primaryNav :is(.navDirect[aria-current],button[data-current=true],button[aria-expanded=true])::after{background:#d4f4a2;height:3px}
+.web .siteHead .navright .login{background:#064b37;color:#fff;border-radius:9px}
+.web .siteHead .navright .langSwitch{border-radius:9px}
+.web .primaryNav .navList{border-radius:0 0 15px 15px}
+html:has(.siteHead){scroll-padding-top:127px}
+.web .recentSection{border-bottom:1px solid var(--line)}
+.recentGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:26px 0 25px}
+.recentCard{padding:25px;border:1px solid #d4e4d7;border-radius:14px;background:#f7fbf7;display:flex;flex-direction:column;align-items:flex-start;gap:13px}
+.recentCard time{color:var(--green);font-weight:750;font-size:.9rem}
+.recentCard h3{font-size:clamp(1.2rem,2vw,1.6rem);color:var(--pine);line-height:1.25}
+.recentCard p{color:var(--muted);line-height:1.6}
+.recentCard a{color:var(--green);font-weight:750;margin-top:auto;text-decoration:underline;text-underline-offset:4px}
+.web .weeklyPair{display:block!important;padding:0!important}
+.web .weeklyPair #stories,.web .weeklyPair #word{padding:clamp(32px,5vw,70px) 0!important;border-left:0!important}
+.web .weeklyPair #word{border-top:1px solid var(--line)}
+.pendingMedia img{display:block;width:100%;height:auto;aspect-ratio:1.45;object-fit:cover}
+.pendingMedia span{display:block;padding:15px 20px;line-height:1.35;font-size:.9rem;background:#003d2b;color:#fff}
+.pendingSpotlight .storyCopy>div:last-child{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.web .weeklyPair .wordBlock{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(25px,6vw,85px);align-items:center}
+.web .weeklyVerse{align-items:start;justify-items:start;text-align:left;padding:clamp(26px,4vw,45px);gap:16px}
+.weeklyVerse blockquote{margin:0;font-size:clamp(1.2rem,2.4vw,1.85rem);font-weight:700;line-height:1.5;color:white}
+.weeklyVerse .verseMeaning{color:#e1f5e3;font-size:1rem;margin:0}
+.weeklyLesson time{display:block;color:var(--muted);margin:6px 0 16px}
+.weeklyLesson h3{margin:20px 0 7px;color:var(--pine)}
+.web .editions.magbooks{grid-template-columns:repeat(2,minmax(0,1fr))}
+.web .paymentStatus{background:#edf7ec;color:#184b37;border:1px solid #d0e7d3;padding:15px 18px;border-radius:10px;margin:22px 0}
+.checkout{border:1px solid #c5dacb;border-radius:15px;padding:25px;margin-top:20px;background:#f5faf6;display:grid;grid-template-columns:1.2fr .7fr .8fr 1.5fr;align-items:center;gap:18px}
+.checkout h3,.checkout strong{color:var(--pine)}
+.checkout strong{display:block;font-size:1.45rem}
+.checkout input{display:block;width:90px;padding:10px;border:1px solid #a6c3ae;border-radius:7px;margin-top:6px;background:white}
+.checkout>div:last-child{display:grid;gap:8px}
+.checkout p{font-size:.95rem;line-height:1.5}
+.checkout .soft,.checkout .btn{width:max-content;max-width:100%}
+@media(max-width:1100px){.web .primaryNav{justify-content:space-between;gap:8px}.web .siteHead .brand{height:68px}.web .navLeadership{display:none!important}html:has(.siteHead){scroll-padding-top:118px}}
+@media(max-width:740px){
+ .web .siteHead .brand{height:64px;margin-left:3vw}
+ .web .siteHead .navright{margin-right:3vw}
+ .web .primaryNav{padding:0 3vw;gap:6px;min-height:46px}
+ .web .primaryNav .navDirect,.web .primaryNav .navGroup>button{min-height:46px;font-size:.87rem}
+ .recentGrid,.web .weeklyPair .wordBlock{grid-template-columns:1fr}
+ .recentGrid{gap:13px}
+ .recentCard{padding:20px}
+ .pendingSpotlight{grid-template-columns:1fr;gap:24px}
+ .web .editions.magbooks{grid-template-columns:1fr}
+ .checkout{grid-template-columns:1fr 1fr;padding:18px;gap:15px}
+ .checkout>div:last-child{grid-column:1/-1}
+ html:has(.siteHead){scroll-padding-top:111px}
+}
+@media(max-width:355px){.web .primaryNav .navGroup>button{font-size:.78rem}.web .primaryNav{gap:2px}}
