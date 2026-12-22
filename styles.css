@@ -716,3 +716,25 @@ html:has(.siteHead){scroll-padding-top:127px}
  .web .hero[data-slide="0"] .heroImg{width:100%;object-fit:cover;object-position:center 6%}
  .web .hero[data-slide="0"] .wash{background:linear-gradient(0deg,#00452f 0%,#00452ff5 16%,#00452f66 33%,transparent 60%)}
 }
+
+/* Graduate-only homepage slider and the dedicated Ladies' Talk photo album. */
+.web .hero .controls .dot:nth-child(3){margin-right:0}
+.web .hero .controls .dot:nth-child(7){margin-right:10px}
+.web .hero .controls button.heroPlay{flex:none}
+.web .hero:not([data-slide="0"]) .heroImg{object-fit:cover;object-position:center 40%}
+@media(min-width:741px){.web .hero:not([data-slide="0"]) h1{font-size:clamp(3.5rem,5.35vw,5.9rem)}}
+@media(max-width:740px){
+ .web .hero:not([data-slide="0"]) h1{font-size:clamp(1.9rem,9.55vw,3.7rem)}
+ .web .hero h1 span{display:inline}
+ .web .hero .controls{gap:5px}
+ .web .hero .controls .dot:nth-child(7){margin-right:4px}
+}
+.web .ladiesAlbum{margin-top:clamp(36px,6vw,70px);padding-top:clamp(30px,5vw,55px);border-top:1px solid var(--line)}
+.web .ladiesPhotoGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:25px}
+.web .ladiesPhotoGrid figure{margin:0;min-width:0}
+.web .ladiesPhotoGrid a{display:block;overflow:hidden;border-radius:13px;background:#eef5ee}
+.web .ladiesPhotoGrid img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:center;transition:transform .2s ease}
+.web .ladiesPhotoGrid a:hover img{transform:scale(1.025)}
+.web .ladiesPhotoGrid figcaption{font-size:.9rem;font-weight:650;line-height:1.35;color:var(--muted);margin:9px 0 0}
+@media(max-width:980px){.web .ladiesPhotoGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.web .ladiesPhotoGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.web .ladiesPhotoGrid figcaption{font-size:.82rem}}
