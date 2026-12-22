@@ -785,3 +785,21 @@ html:has(.siteHead){scroll-padding-top:127px}
 .impactDetail p{color:var(--muted);line-height:1.65}
 @media(max-width:1000px){.eventCards{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.recentCompactList{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.eventCards,.recentCompactList,.upcomingCompact{grid-template-columns:1fr}.eventCardBody{padding:16px}.eventAlbumMedia{aspect-ratio:1.45}.recentCompactList{gap:8px}.recentCompactList>a{padding:12px 15px;flex-direction:row;justify-content:space-between;align-items:center}.recentCompactList time{flex:none}.recentCompactList strong{font-size:.91rem;text-align:right}.archiveContent{padding:12px}.web .eventHub .eventDisclosure summary{font-size:.95rem}.eventAlbumArrow{width:36px;height:36px}}
+.web .alumProfile{display:grid;grid-template-columns:minmax(145px,205px) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,70px)}
+.web .alumProfile img{width:100%;height:auto;border-radius:16px;display:block}
+.web .alumProfile h2,.web .missionVoices h2{margin:8px 0 18px}
+.web .alumProfile p,.web .missionVoices blockquote{font-size:clamp(1rem,1.2vw,1.14rem);line-height:1.65;color:#324e46;max-width:74ch;margin:0 0 14px}
+.web .alumProfile a{color:var(--pine);text-decoration:underline;text-underline-offset:4px;font-weight:650}
+.web .missionVoices{border-top:1px solid var(--line);padding:clamp(32px,4vw,58px) 0;scroll-margin-top:145px}
+.web .voiceGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.web .voiceGrid figure{background:#f2f8f3;margin:0;padding:clamp(18px,2vw,28px);border-radius:16px}
+.web .voiceGrid figcaption{display:flex;gap:14px;align-items:center;color:var(--pine);font-size:1.1rem;margin-bottom:18px}
+.web .voiceGrid img{width:68px;height:68px;border-radius:50%;object-fit:cover}
+.web .missionVoices blockquote{margin:0}
+.web .eventList{margin:24px 0 0}
+.web .eventList article{display:flex;align-items:center;gap:18px;border-top:1px solid var(--line);padding:16px 0;scroll-margin-top:145px}
+.web .eventList h3{flex:0 0 21%;font-size:1.12rem;margin:0}
+.web .eventList p{margin:0;flex:1;color:#405850}
+.web .eventList button{white-space:nowrap}
+@media(max-width:940px){.web .voiceGrid{grid-template-columns:1fr}.web .eventList article{display:block}.web .eventList p{margin:6px 0}.web .voiceGrid figcaption{margin-bottom:10px}}
+@media(max-width:640px){.web .alumProfile{display:block}.web .alumProfile img{float:left;width:26%;max-width:106px;margin:0 17px 14px 0}.web .alumProfile h2{font-size:1.6rem;line-height:1.13}.web .alumProfile p:first-of-type{clear:both;padding-top:8px}.web .alumProfile .eyebrow{font-size:.75rem;letter-spacing:.06em}}
