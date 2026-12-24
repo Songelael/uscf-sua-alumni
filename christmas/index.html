@@ -248,7 +248,7 @@ el('save').onclick=async()=>{
  line(el('heading').textContent,540,'166px Carol','#ffdf9a')
  line(el('bless').textContent,669,'50px Inter','#fff9ec')
  line(choose('Christmas 2026','Krismasi 2026')+'   •   '+el('ref').textContent,782,'38px Inter','#ffdf9a')
- let a=document.createElement('a');a.download='USCF-Christmas-2026.png';a.href=c.toDataURL();a.click()
+ let a=document.createElement('a');a.download='USCF-Christmas-2026.png';c.toBlob(blob=>{if(!blob)return;let u=URL.createObjectURL(blob);a.href=u;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)},'image/png')
  }catch{el('status').textContent=choose('Please reload and try again.','Fungua ukurasa upya na ujaribu tena.')}
 }
 </script></body></html>
